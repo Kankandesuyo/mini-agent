@@ -1,0 +1,14 @@
+# 密钥：绝不提交
+.env
+*.env
+!.env.example
+
+# 运行时数据（session 记录和 trace 日志）
+data/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
